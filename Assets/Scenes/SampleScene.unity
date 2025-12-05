@@ -424,6 +424,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6635245195314443262, guid: 63d2f0582896b4983bcf291151a23e66, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1414138961}
+    - targetCorrespondingSourceObject: {fileID: 6635245195314443262, guid: 63d2f0582896b4983bcf291151a23e66, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1414138963}
     - targetCorrespondingSourceObject: {fileID: -3763594270712167211, guid: 63d2f0582896b4983bcf291151a23e66, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1632006641}
@@ -460,7 +463,7 @@ MonoBehaviour:
   showVisemes: 0
   debugVisemesKey: 100
   skipAudioSource: 0
-  gain: 0.5
+  gain: 1
   debugLaughterKey: 104
   showLaughter: 0
   laughterScore: 0
@@ -588,14 +591,35 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   skinnedMeshRenderer: {fileID: 1414138955}
-  visemeToBlendTargets: 00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0a000000ffffffffffffffffffffffffffffffff
+  visemeToBlendTargets: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e000000
   enableVisemeTestKeys: 0
   visemeTestKeys: 600000000900000071000000770000006500000072000000740000007900000075000000690000006f000000700000005b0000005d0000005c000000
   laughterKey: 301
   laughterBlendTarget: 15
-  laughterThreshold: 0.664
+  laughterThreshold: 0.735
   laughterMultiplier: 1.5
-  smoothAmount: 90
+  smoothAmount: 25
+--- !u!114 &1414138963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414138954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0b97b38f2f1fd24185315141a6c6a56, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinnedMeshRenderer: {fileID: 1886559533}
+  visemeToBlendTargets: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e000000
+  enableVisemeTestKeys: 0
+  visemeTestKeys: 600000000900000071000000770000006500000072000000740000007900000075000000690000006f000000700000005b0000005d0000005c000000
+  laughterKey: 301
+  laughterBlendTarget: 15
+  laughterThreshold: 0.5
+  laughterMultiplier: 1.5
+  smoothAmount: 70
 --- !u!1 &1460902217
 GameObject:
   m_ObjectHideFlags: 0
@@ -798,6 +822,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22b32b20da7d5440db465193b5cec72d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!137 &1886559533 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 4495114683468275367, guid: 63d2f0582896b4983bcf291151a23e66, type: 3}
+  m_PrefabInstance: {fileID: 1414138953}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
